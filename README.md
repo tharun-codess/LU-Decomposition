@@ -33,6 +33,9 @@ RegisterNumber:
 
 ## Output:
 ![lu decomposition]()
+<img width="905" height="942" alt="Screenshot 2025-11-21 204712" src="https://github.com/user-attachments/assets/1393c75a-2ae2-41f7-aaff-6b79b17e5f4a" />
+<img width="1312" height="902" alt="Screenshot 2025-11-21 204643" src="https://github.com/user-attachments/assets/7e027d4d-df43-441a-813a-48cbf43fa8bf" />
+
 
 
 ## Result:
